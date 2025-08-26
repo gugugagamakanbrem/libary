@@ -1,0 +1,51 @@
+.dashboard-user {
+    padding: 24px;
+    background-color: #f5f6fa;
+    flex: 1;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  
+  .breadcrumb {
+    font-size: 14px;
+    color: #888;
+  }
+  
+  .user-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .user-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+  }
+  
+  .greeting-card {
+    background-color: #e9ecef;
+    padding: 16px;
+    margin-bottom: 16px;
+    border-left: 4px solid #007bff;
+  }
+  
+  .main-logo-section {
+    text-align: center;
+    background-color: white;
+    padding: 32px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  }
+  
+  .main-logo {
+    width: 100px;
+    margin-bottom: 16px;
+  }
+  
